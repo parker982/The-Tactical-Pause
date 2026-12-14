@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Tactical Pause | A paid room for health coaches and mentors</title>
-  <meta name="description" content="A members-only room where coaches and mentors in health, nutrition, hormones, peptides and personal development build the clinical literacy to interpret, guide and decide well. Education, never medical advice." />
+  <title>The Tactical Pause | A paid room for coaches and mentors</title>
+  <meta name="description" content="A paid room where coaches and mentors in nutrition, fitness, health, wellness and personal development learn the pause: see the whole person, read the context, know the line and choose the next move. Education, never medical advice." />
   <meta property="og:title" content="The Tactical Pause" />
-  <meta property="og:description" content="Your clients have the data. The Tactical Pause helps the people guiding them learn to read it. A paid room for coaches and mentors." />
+  <meta property="og:description" content="Answers are everywhere. The pause is rare. A paid room for coaches and mentors in nutrition, fitness, health and personal development." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.thetacticalpause.com/" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="The Tactical Pause" />
-  <meta name="twitter:description" content="Your clients have the data. The Tactical Pause helps the people guiding them learn to read it." />
+  <meta name="twitter:description" content="Answers are everywhere. The pause is rare." />
   <meta name="theme-color" content="#13201c" />
   <link rel="canonical" href="https://www.thetacticalpause.com/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,8 +29,8 @@
         <span class="brand-name">The Tactical Pause</span>
       </a>
       <nav class="nav-links" aria-label="Main">
-        <a href="#shift">Why now</a>
-        <a href="#line">The line</a>
+        <a href="#pause">The pause</a>
+        <a href="#line">Hormones and peptides</a>
         <a href="#inside">Membership</a>
         <a href="#founders">Founders</a>
         <a href="#faq">Questions</a>
@@ -45,74 +45,154 @@
     <section id="top" class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="hero-intro">A paid room for coaches and mentors in health, nutrition, hormones, peptides and personal development.</p>
-          <h1>Your clients already have the data. Can you read it?</h1>
-          <p class="hero-lede">Information is everywhere now. What your clients need from you is interpretation, direction and judgment. The Tactical Pause is where the people guiding them build that literacy, with two founders who bring fifty combined years of coaching and clinical experience.</p>
+          <p class="hero-intro">A paid room for coaches and mentors in nutrition, fitness, health, wellness and personal development.</p>
+          <h1>Answers are everywhere. The pause is rare.</h1>
+          <p class="hero-lede">Your clients show up with a macro plan from an app, a training split from a creator, a wearable that says they're under-recovered and a peptide their buddy swears by. Before you answer, you pause. You see the whole person, read the context, know your line and choose the next move. The Tactical Pause is where coaches and mentors sharpen that skill, with two founders who bring fifty years across nutrition, performance, personal development and clinical practice.</p>
           <div class="hero-actions">
             <a class="btn" href="#apply">Apply for founding membership</a>
-            <a class="text-link" href="#inside">See what membership includes</a>
+            <a class="text-link" href="#pause">See what the pause looks like</a>
           </div>
-          <p class="hero-note">Clinically literate education. Never medical advice, prescriptions or protocols.</p>
+          <p class="hero-note">From meal plans to hormones: clinically literate education, never medical advice.</p>
         </div>
 
-        <figure class="panel" aria-labelledby="panel-caption">
-          <div class="panel-head">
-            <span>Client panel, male, 41</span>
-            <span>Collected 07:40</span>
+        <figure class="file" aria-label="Example client file with coaching notes">
+          <div class="file-tabs" role="tablist" aria-label="Client file">
+            <button role="tab" id="t-text" aria-controls="p-text" aria-selected="true">Text, 10:42 PM</button>
+            <button role="tab" id="t-food" aria-controls="p-food" aria-selected="false" tabindex="-1">Food log</button>
+            <button role="tab" id="t-train" aria-controls="p-train" aria-selected="false" tabindex="-1">Training</button>
+            <button role="tab" id="t-labs" aria-controls="p-labs" aria-selected="false" tabindex="-1">Labs</button>
           </div>
-          <table class="panel-table">
-            <thead>
-              <tr><th scope="col">Marker</th><th scope="col">Result</th><th scope="col">Reference</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Total testosterone</th><td>412 <span class="u">ng/dL</span></td><td>264–916</td>
-              </tr>
-              <tr class="note-row"><td colspan="3"><span class="note" style="--i:0">In range isn't the whole story. Read it with SHBG.</span></td></tr>
-              <tr>
-                <th scope="row">SHBG</th><td class="flag">68 <span class="u">nmol/L</span> <b>H</b></td><td>10–57</td>
-              </tr>
-              <tr class="note-row"><td colspan="3"><span class="note" style="--i:1">This changes what the total means. Ask what's driving it.</span></td></tr>
-              <tr>
-                <th scope="row">Estradiol</th><td>31 <span class="u">pg/mL</span></td><td>8–35</td>
-              </tr>
-              <tr class="note-row"><td colspan="3"><span class="note" style="--i:2">Ask which assay. Sensitive and standard tests differ.</span></td></tr>
-              <tr>
-                <th scope="row">Hematocrit</th><td class="flag">52.1 <span class="u">%</span> <b>H</b></td><td>38.5–50.0</td>
-              </tr>
-              <tr class="note-row"><td colspan="3"><span class="note note-refer" style="--i:3">Out of range: that's the prescriber's call. Refer it.</span></td></tr>
-            </tbody>
-          </table>
-          <figcaption id="panel-caption">Illustrative panel. This is how the room learns to read the context around a result, and when a result belongs with a licensed clinician.</figcaption>
+
+          <div class="file-sheet">
+            <!-- Text message -->
+            <div class="file-panel is-active" role="tabpanel" id="p-text" aria-labelledby="t-text">
+              <p class="sheet-head"><span>Client: Mike, 38</span><span>Thursday</span></p>
+              <div class="bubble">My buddy's on a peptide stack and dropped 20 lbs. Should I start?? Also been skipping breakfast and sleeping like 5 hrs lol</div>
+              <ul class="notes">
+                <li class="note" style="--i:0">The peptide is the headline. Five hours of sleep is the story.</li>
+                <li class="note" style="--i:1">What's the real goal: weight, energy, or keeping up with his buddy?</li>
+                <li class="note note-refer" style="--i:2">Sourcing and dosing aren't ours. Know who to refer him to.</li>
+              </ul>
+            </div>
+
+            <!-- Food log -->
+            <div class="file-panel" role="tabpanel" id="p-food" aria-labelledby="t-food" hidden>
+              <p class="sheet-head"><span>Client: Dana, 44</span><span>Food log, 4 days</span></p>
+              <table class="sheet-table">
+                <thead><tr><th scope="col">Day</th><th scope="col">Calories</th><th scope="col">Protein</th><th scope="col">First meal</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Mon</th><td>1,450</td><td>62 g</td><td>2:30 PM</td></tr>
+                  <tr><th scope="row">Tue</th><td>1,380</td><td>58 g</td><td>1:45 PM</td></tr>
+                  <tr><th scope="row">Wed</th><td>1,520</td><td>70 g</td><td>3:00 PM</td></tr>
+                  <tr class="hot"><th scope="row">Sat</th><td>3,100</td><td>95 g</td><td>11:00 AM</td></tr>
+                </tbody>
+              </table>
+              <ul class="notes">
+                <li class="note" style="--i:0">Under-eating all week, then Saturday. That's the cycle, not willpower.</li>
+                <li class="note" style="--i:1">Protein comes late. That's the first lever to pull.</li>
+                <li class="note" style="--i:2">Ask what happens at 9 PM, not just what's on the plate.</li>
+              </ul>
+            </div>
+
+            <!-- Training -->
+            <div class="file-panel" role="tabpanel" id="p-train" aria-labelledby="t-train" hidden>
+              <p class="sheet-head"><span>Client: Jess, 31</span><span>Training, week 11</span></p>
+              <table class="sheet-table">
+                <thead><tr><th scope="col">Day</th><th scope="col">Session</th><th scope="col">Effort</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Mon</th><td>Upper, heavy</td><td>9/10</td></tr>
+                  <tr><th scope="row">Tue</th><td>Run, 5 mi</td><td>8/10</td></tr>
+                  <tr><th scope="row">Wed</th><td>Lower, heavy</td><td>9/10</td></tr>
+                  <tr><th scope="row">Thu</th><td>HIIT class</td><td>9/10</td></tr>
+                  <tr class="hot"><th scope="row">Sat</th><td>Long run, 10 mi</td><td>10/10</td></tr>
+                </tbody>
+              </table>
+              <ul class="notes">
+                <li class="note" style="--i:0">Eleven weeks, no deload. Lifting harder won't fix a recovery problem.</li>
+                <li class="note" style="--i:1">Ask what changed at home before changing the program.</li>
+              </ul>
+            </div>
+
+            <!-- Labs -->
+            <div class="file-panel" role="tabpanel" id="p-labs" aria-labelledby="t-labs" hidden>
+              <p class="sheet-head"><span>Client: Mark, 41</span><span>Collected 7:40 AM</span></p>
+              <table class="sheet-table">
+                <thead><tr><th scope="col">Marker</th><th scope="col">Result</th><th scope="col">Reference</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Total testosterone</th><td>412 ng/dL</td><td>264–916</td></tr>
+                  <tr class="hot"><th scope="row">SHBG</th><td>68 nmol/L H</td><td>10–57</td></tr>
+                  <tr class="hot"><th scope="row">Hematocrit</th><td>52.1 % H</td><td>38.5–50.0</td></tr>
+                </tbody>
+              </table>
+              <ul class="notes">
+                <li class="note" style="--i:0">In range isn't the whole story. Read it with SHBG.</li>
+                <li class="note note-refer" style="--i:1">Out of range: that's the prescriber's call. Refer it.</li>
+              </ul>
+            </div>
+          </div>
+          <figcaption>Illustrative client files. In the room, you learn to read what's really going on before you answer.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- THE SHIFT -->
-    <section id="shift" class="section shift">
+    <!-- THE PAUSE -->
+    <section id="pause" class="section pause">
       <div class="wrap">
-        <h2 class="section-title">The questions changed. Most coaches didn't.</h2>
-        <div class="shift-grid">
-          <div class="shift-col shift-then">
-            <h3>What clients used to ask</h3>
-            <ul>
-              <li>“What's a peptide?”</li>
-              <li>“Is HRT safe?”</li>
-              <li>“What should I eat?”</li>
-              <li>“How much protein do I need?”</li>
-            </ul>
-          </div>
-          <div class="shift-col shift-now">
-            <h3>What they show up with now</h3>
-            <ul>
-              <li>A hormone panel from a telehealth clinic and three podcast opinions about it</li>
-              <li>A peptide stack a friend recommended, and questions about every piece of it</li>
-              <li>Eighteen months of wearable data and a CGM they don't trust</li>
-              <li>A perimenopause question their doctor rushed past</li>
-            </ul>
-          </div>
+        <div class="pause-head">
+          <h2 class="section-title">What a tactical pause looks like</h2>
+          <p>It's the moment between a client's question and your answer. Most coaches skip it. Members learn to use it, every time, on every kind of question.</p>
         </div>
-        <p class="shift-close">They don't need more information. They need someone who can interpret it, ask the right questions, see the whole person and know where coaching stops. That takes literacy. The Tactical Pause is where you build it.</p>
+        <ol class="pause-steps">
+          <li>
+            <h3>Don't take the bait.</h3>
+            <p>The loudest question is rarely the most important one. A peptide question is often a sleep, stress or nutrition question in disguise.</p>
+          </li>
+          <li>
+            <h3>See the whole person.</h3>
+            <p>Food, training, sleep, stress, relationships, labs. It's one system living one life, and the plan has to account for all of it.</p>
+          </li>
+          <li>
+            <h3>Know your line.</h3>
+            <p>What you can coach, what you can explain, and what belongs with a clinician. Knowing the difference is what makes people trust you.</p>
+          </li>
+          <li>
+            <h3>Choose the next move.</h3>
+            <p>One useful decision the client can actually carry out this week. Information that can't become action isn't finished.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DOMAINS -->
+    <section class="section domains">
+      <div class="wrap">
+        <h2 class="section-title">What the room covers</h2>
+        <div class="domain-grid">
+          <article>
+            <h3>Nutrition and body composition</h3>
+            <p>Fueling, fat loss, muscle gain and supplementation for real lives and real schedules, not just the textbook case.</p>
+          </article>
+          <article>
+            <h3>Training and performance</h3>
+            <p>Programming, recovery and progression from Division I and pro sport down to the parent with forty minutes a day.</p>
+          </article>
+          <article>
+            <h3>Health and wellness</h3>
+            <p>Sleep, stress, energy and the daily habits that decide whether anything else works.</p>
+          </article>
+          <article>
+            <h3>Personal development and behavior</h3>
+            <p>Mindset, sobriety, relationships, identity and the personal work that makes change hold.</p>
+          </article>
+          <article class="domain-hook">
+            <h3>Hormones, peptides and labs</h3>
+            <p>The conversation everyone wants to have, held with real clinical literacy and given its place in the whole picture.</p>
+          </article>
+          <article>
+            <h3>The craft of coaching</h3>
+            <p>Scope, referrals, hard conversations, boundaries and building a practice that lasts.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -120,16 +200,16 @@
     <section id="line" class="section line">
       <div class="wrap">
         <div class="line-intro">
-          <h2 class="section-title">Clinically literate. Never medical advice.</h2>
-          <p>This space is loud. It's full of protocols for sale and certainty for show. We hold a different line, and it's why serious practitioners trust the room.</p>
+          <h2 class="section-title">The conversation everyone wants to have</h2>
+          <p>Hormones and peptides are what everyone's talking about, so we talk about them, with twenty years of clinical experience in the room. They get the place they deserve: an important part of the person, never the whole plan. And we hold a clear line on what this is.</p>
         </div>
         <div class="line-grid">
           <div class="line-col line-in">
             <h3>Inside the room</h3>
             <ul>
-              <li>What the evidence says, and how strong it actually is</li>
-              <li>What a marker means in context, and what to look at next</li>
-              <li>How hormones, peptides, nutrition, sleep and stress interact in one person</li>
+              <li>What the evidence says about nutrition, training, supplements, hormones and peptides, and how strong it really is</li>
+              <li>How to read labs and wearable data in context</li>
+              <li>How food, training, sleep, stress and hormones interact in one person</li>
               <li>The questions to ask a client, and the ones to send to their clinician</li>
               <li>Where your scope ends, and how to refer well</li>
               <li>How to talk about all of it without overpromising</li>
@@ -138,45 +218,12 @@
           <div class="line-col line-out">
             <h3>Outside the room</h3>
             <ul>
-              <li>Diagnosis or treatment</li>
+              <li>Medical advice, diagnosis or treatment</li>
               <li>Dosing, prescriptions or protocols to copy</li>
               <li>Where to buy compounds</li>
               <li>Hype, guru worship or performed certainty</li>
             </ul>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DOMAINS -->
-    <section class="section domains">
-      <div class="wrap">
-        <h2 class="section-title">What you'll get fluent in</h2>
-        <div class="domain-grid">
-          <article>
-            <h3>Labs and data</h3>
-            <p>Reading panels, wearables and metabolic markers in context: what's normal, what's optimal and what's noise.</p>
-          </article>
-          <article>
-            <h3>Hormones and HRT literacy</h3>
-            <p>Endocrine interactions for men and women, TRT, perimenopause and what a well-managed course looks like from the outside.</p>
-          </article>
-          <article>
-            <h3>Peptides, honestly</h3>
-            <p>What the research shows and doesn't, the real risks, and the quality and legal questions every client should be asking.</p>
-          </article>
-          <article>
-            <h3>Nutrition and body composition</h3>
-            <p>Fueling, body composition and supplementation for real lives, not just the textbook case.</p>
-          </article>
-          <article>
-            <h3>Recovery and behavior change</h3>
-            <p>Sleep, stress, sobriety and the personal work that decides whether any plan actually holds.</p>
-          </article>
-          <article>
-            <h3>The craft of guiding people</h3>
-            <p>Scope of practice, referrals, difficult conversations, boundaries and building a practice that lasts.</p>
-          </article>
         </div>
       </div>
     </section>
@@ -327,6 +374,38 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Client file tabs: click or arrow keys to switch; auto-advances until the visitor interacts.
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.file-tabs [role="tab"]'));
+      if (!tabs.length) return;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var current = 0, timer = null;
+      function show(i, focus) {
+        current = (i + tabs.length) % tabs.length;
+        tabs.forEach(function (t, n) {
+          var on = n === current, panel = document.getElementById(t.getAttribute('aria-controls'));
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          panel.hidden = !on;
+          panel.classList.remove('is-active');
+          if (on) { void panel.offsetWidth; panel.classList.add('is-active'); }
+        });
+        if (focus) tabs[current].focus();
+      }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+      tabs.forEach(function (t, n) {
+        t.addEventListener('click', function () { stop(); show(n); });
+        t.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') { stop(); show(current + 1, true); e.preventDefault(); }
+          if (e.key === 'ArrowLeft') { stop(); show(current - 1, true); e.preventDefault(); }
+        });
+      });
+      var file = document.querySelector('.file');
+      file.addEventListener('pointerenter', stop);
+      file.addEventListener('focusin', stop);
+      if (!reduce) timer = setInterval(function () { show(current + 1); }, 7500);
+    })();
   </script>
 </body>
 </html>
